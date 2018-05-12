@@ -7,7 +7,7 @@ Content can be displayed inline or using a module:
 Using Inline content
 Guests will see the content within these tags {guest}{/guest}.
 
-**Example: **
+**Example:**
 {guest}content to display{/guest}
 Will show for guests: content to display
 
